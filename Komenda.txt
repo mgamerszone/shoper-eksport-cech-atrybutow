@@ -1,0 +1,7 @@
+python export_shoper_attrs_and_features_xlsx.py `
+  --base-url wpisz_adres_domeny_roboczej_shopera `
+  --token "WPISZ_TOKEN" `
+  --out attributes.xlsx `
+  --verbose
+
+
